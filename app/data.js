@@ -7,6 +7,7 @@ export const profile = {
   email: "vijayarajsubramani@gmail.com",
   linkedin: "https://www.linkedin.com/in/vijayarajs/",
   github: "https://github.com/vijayarajsubramani",
+  phone: "+91 8526475450",
 };
 
 export const projects = [
@@ -43,14 +44,24 @@ export const projects = [
 ];
 
 export const experience = [
-  { role: "Senior Digital Engineer, Sonata Software", period: "Jun 2024 – now" },
-  { role: "Senior Software Engineer, Mirafra Technology", period: "Nov 2023 – Jun 2024" },
+  {
+    role: "Senior Digital Engineer, Sonata Software",
+    period: "Jun 2024 – now",
+  },
+  {
+    role: "Senior Software Engineer, Mirafra Technology",
+    period: "Nov 2023 – Jun 2024",
+  },
   { role: "Software Engineer, Claritaz Tech", period: "Feb 2022 – Apr 2023" },
   { role: "UI Developer, Simply-Logic Tech", period: "Feb 2020 – Jul 2021" },
 ];
 
 export const skills = [
-  { group: "Frontend", items: "React.js, Next.js, Redux, TypeScript, JavaScript, Tailwind, HTML5, CSS3" },
+  {
+    group: "Frontend",
+    items:
+      "React.js, Next.js, Redux, TypeScript, JavaScript, Tailwind, HTML5, CSS3",
+  },
   { group: "Backend", items: "Node.js, Express.js, Nest.js, REST APIs" },
   { group: "Cloud", items: "AWS Lambda, S3, Cognito" },
   { group: "Testing", items: "React Testing Library" },

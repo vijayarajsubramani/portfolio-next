@@ -65,6 +65,7 @@ export default function Home() {
         </p>
         <div className="links">
           <a href={`mailto:${profile.email}`}>{profile.email}</a>
+          <a href={`tel:${profile.phone}`}>{profile.phone}</a>
           <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">
             LinkedIn
           </a>
