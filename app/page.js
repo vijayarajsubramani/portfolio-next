@@ -7,7 +7,7 @@ export default function Home() {
       <nav>
         <span className="name">{profile.name}</span>
         <span>
-          <a href="#work">Work</a>
+          <a href="#projects">Projects</a>
           <a href="#experience">Experience</a>
           <a href="#contact">Contact</a>
           <ThemeToggle />
@@ -19,8 +19,33 @@ export default function Home() {
         <p className="lead">{profile.intro}</p>
       </header>
 
-      <section id="work">
-        <h2>Selected work</h2>
+      <section id="contact">
+        <div className="links">
+          <a href={`mailto:${profile.email}`}>{profile.email}</a>
+          <a href={`tel:${profile.phone}`}>{profile.phone}</a>
+          <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
+          <a href={profile.github} target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <dl className="skills">
+          {skills.map((s) => (
+            <div className="skill-row" key={s.group}>
+              <dt>{s.group}</dt>
+              <dd>{s.items}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
         {projects.map((p) => (
           <div className="item" key={p.title}>
             <div className="row">
@@ -43,36 +68,6 @@ export default function Home() {
             </div>
           </div>
         ))}
-      </section>
-
-      <section id="skills">
-        <h2>Skills</h2>
-        <dl className="skills">
-          {skills.map((s) => (
-            <div className="skill-row" key={s.group}>
-              <dt>{s.group}</dt>
-              <dd>{s.items}</dd>
-            </div>
-          ))}
-        </dl>
-      </section>
-
-      <section id="contact">
-        <h2>Contact</h2>
-        <p>
-          Open to React and Node.js roles. The easiest way to reach me is by
-          email.
-        </p>
-        <div className="links">
-          <a href={`mailto:${profile.email}`}>{profile.email}</a>
-          <a href={`tel:${profile.phone}`}>{profile.phone}</a>
-          <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">
-            LinkedIn
-          </a>
-          <a href={profile.github} target="_blank" rel="noopener noreferrer">
-            GitHub
-          </a>
-        </div>
       </section>
 
       <footer>
