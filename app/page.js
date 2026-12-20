@@ -27,6 +27,7 @@ export default function Home() {
           <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">
             LinkedIn
           </a>
+          <a>Chennai</a>
         </div>
       </section>
 
