@@ -42,19 +42,6 @@ export default function Home() {
         </dl>
       </section>
 
-      <section id="projects">
-        <h2>Projects</h2>
-        {projects.map((p) => (
-          <div className="item" key={p.title}>
-            <div className="row">
-              <span className="title">{p.title}</span>
-            </div>
-            <p>{p.text}</p>
-            <div className="tags">{p.tags.join(" · ")}</div>
-          </div>
-        ))}
-      </section>
-
       <section id="experience">
         <h2>Experience</h2>
         {experience.map((e) => (
@@ -64,6 +51,19 @@ export default function Home() {
               <span className="meta">{e.period}</span>
             </div>
             <div className="tags">{e.location}</div>
+          </div>
+        ))}
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        {projects.map((p) => (
+          <div className="item" key={p.title}>
+            <div className="row">
+              <span className="title">{p.title}</span>
+            </div>
+            <p>{p.text}</p>
+            <div className="tags">{p.tags.join(" · ")}</div>
           </div>
         ))}
       </section>

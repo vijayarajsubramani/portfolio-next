@@ -150,11 +150,12 @@ h2 {
 
 .title {
   font-weight: 400;
+  font-size: 15px;
 }
 
 .meta {
   color: var(--muted);
-  font-size: 10px;
+  font-size: 11px;
 }
 
 .item p {
