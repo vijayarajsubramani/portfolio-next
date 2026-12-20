@@ -1,92 +1,132 @@
 // Edit this file to update the site content.
 export const profile = {
   name: "Vijayaraj S",
-  headline: "Full stack developer building fast, scalable web apps.",
-  intro: `Full Stack Developer with 5+ years of experience building scalable web applications
-  using React.js, Next.js, Node.js, and Express.js across e-commerce, banking, and
-  marketplace domains. Skilled in SSR, REST API development, performance
-  optimization, and AWS services. Experienced in developing secure,
-  high-performance applications and integrating third-party services. Exploring ways
-  to add AI features to React and Node applications.`,
+  role: "Full Stack Developer",
+  stack: "React.js · Next.js · Node.js · AWS",
+  summary:
+    "5+ years of experience building scalable web applications with React.js, Next.js, Node.js and Express.js across e-commerce, banking and marketplace domains. Skilled in SSR, REST API development, performance optimization and AWS services. Experienced in building secure, high-performance applications and integrating third-party services.",
+  phone: "+918526475450",
+  phoneLabel: "+91 85264 75450",
   email: "vijayarajsubramani@gmail.com",
   linkedin: "https://www.linkedin.com/in/vijayarajs/",
-  github: "https://github.com/vijayarajsubramani",
-  phone: "8526475450",
+  location: "Chennai, Tamil Nadu",
 };
-
-export const projects = [
-  {
-    title: "Super App ",
-    text: `Working on the Allen Solly e-commerce website (allensolly.abfrl.in), which lets customers browse products, add to cart and check out securely.
-    Built the checkout flow and integrated multiple payment gateways, along with cart, product catalog, order management, login and
-    customer account pages.
-    Improved page load speed by 60% using server-side rendering, lazy loading, code splitting, caching and image optimization.
-    Created reusable UI components used across pages on web and mobile`,
-    tags: ["Next.js", "Node.js"],
-  },
-  {
-    title: "Digital Banking Platform",
-    text: `Built a web app where customers manage their accounts: dashboard, transaction history, fund transfers, beneficiaries, profile and service requests.
-    Wrote Node.js/Express REST APIs for accounts, transactions, beneficiaries and payments, with token login and role-based access.
-    Added validation to stop invalid transfers, and used pagination, filtering and Redis caching for large transaction lists.
-    Worked with business analysts, QA and backend teams in Agile/Scrum`,
-    tags: ["React", "Next.js", "Node.js", "Express", "Redis"],
-  },
-  {
-    title: "DriveX",
-    text: `Built the buying and selling journeys for a certified pre-owned bike marketplace: vehicle listings, details, search and filters, city selection and wishlist.
-    Connected the Next.js front end to Node.js/Express REST APIs for vehicles, customers, leads and finance/EMI options, with form
-    validation on both client and server.
-    Sped up pages with SSR, lazy loading and image optimization, and used Next.js metadata for SEO on vehicle and city pages.`,
-    tags: ["React", "Next.js", "Node.js", "Express", "AWS"],
-  },
-  {
-    title: "Doorkeeper",
-    text: `Built an admin portal that manages login and access permissions for internal and B2B applications.
-     Used AWS Cognito and a serverless setup with DynamoDB to manage users in one central place.
-     Connected the Node.js backend to AWS services using the AWS SDK`,
-    tags: ["React", "Node.js", "AWS Cognito", "Serverless", "DynamoDB"],
-  },
-  {
-    title: "Family Tree",
-    period: "Personal project",
-    text: "Web app for mapping family relationships, supporting 1000+ members.",
-    tags: ["React", "Node.js"],
-  },
-];
-
-export const experience = [
-  {
-    role: "Sonata Software, Senior Digital Engineer",
-    period: "Jun 2024 – now",
-    location: "Bangalore",
-  },
-  {
-    role: "Mirafra Technology, Software Engineer",
-    period: "Nov 2023 – Jun 2024",
-    location: "Bangalore",
-  },
-  {
-    role: "Claritaz Tech, Software Engineer",
-    period: "Feb 2022 – Apr 2023",
-    location: "Chennai",
-  },
-  {
-    role: "Simply-Logic Tech, UI Developer",
-    period: "Feb 2020 – Jul 2021",
-    location: "Chennai",
-  },
-];
 
 export const skills = [
   {
     group: "Frontend",
-    items: `React.js, Next.js, Redux, Context API, TypeScript, JavaScript (ES6+), HTML5, CSS3, Bootstrap, React Testing Library`,
+    items:
+      "React.js, Next.js, Redux, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3",
+  },
+  { group: "Backend", items: "Node.js, Express.js, Nest.js, REST APIs, Redis" },
+  { group: "Cloud", items: "AWS Lambda, S3, Cognito, DynamoDB, Serverless" },
+  { group: "Testing", items: "React Testing Library" },
+];
+
+export const experience = [
+  {
+    role: "Senior Digital Engineer",
+    company: "Sonata Software (client: ABFRL)",
+    period: "Jun 2024 – Present",
+    location: "Bengaluru",
+    points: [
+      "Building the Super App e-commerce platform with Next.js and Node.js",
+      "Worked on the Allen Solly website: product browsing, secure checkout and payment gateways",
+      "Improved page load speed by 60%",
+    ],
   },
   {
-    group: "Backend",
-    items:
-      "Node.js, Express.js, Nest.js, REST APIs, MongoDB, PostgreSQL, MySQL",
+    role: "Senior Software Engineer",
+    company: "Mirafra Technology",
+    period: "Nov 2023 – Jun 2024",
+    location: "Bengaluru",
+    points: [
+      "Built a digital banking and account management platform",
+      "Developed REST APIs with role-based access, validation, pagination and caching",
+    ],
   },
-  { group: "Cloud", items: "AWS (Lambda, S3, Cognito, DynamoDB), Git, CI/CD" },
+  {
+    role: "Software Engineer",
+    company: "Claritaz Tech",
+    period: "Feb 2022 – Apr 2023",
+    location: "Chennai",
+    points: [
+      "Built DriveX, a certified pre-owned two-wheeler marketplace",
+      "Implemented SSR and SEO for listing and search pages",
+    ],
+  },
+  {
+    role: "UI Developer",
+    company: "Simply-Logic Tech",
+    period: "Feb 2020 – Jul 2021",
+    location: "Chennai",
+    points: [
+      "Built Doorkeeper, an admin portal for authentication and authorization across internal and B2B apps",
+      "Used AWS Cognito, serverless and DynamoDB",
+    ],
+  },
+];
+
+export const projects = [
+  {
+    title: "Super App — Allen Solly",
+    summary:
+      "E-commerce platform with secure checkout and multiple payment gateways",
+    text: "Large-scale e-commerce platform for the Allen Solly brand under Aditya Birla Fashion and Retail.",
+    points: [
+      "Product browsing, secure checkout and multiple payment gateway integrations",
+      "Improved page load speed by 60%",
+      "Worked on the live Allen Solly e-commerce website",
+    ],
+    tags: ["Next.js", "Node.js"],
+    link: { label: "allensolly.abfrl.in", href: "https://allensolly.abfrl.in" },
+  },
+  {
+    title: "Digital Banking Platform",
+    summary: "Customer account dashboard, transfers and service requests",
+    text: "Banking portal where customers manage accounts and everyday transactions.",
+    points: [
+      "Transaction history, fund transfers, beneficiaries and service requests",
+      "REST APIs with role-based access control and backend validation",
+      "Pagination and Redis caching for performance",
+      "Worked in Agile/Scrum with business analysts and QA",
+    ],
+    tags: ["React.js", "Next.js", "Node.js", "Express.js", "Redis"],
+  },
+  {
+    title: "DriveX",
+    summary: "Certified pre-owned two-wheeler marketplace",
+    text: "Marketplace for buying and selling certified pre-owned two-wheelers.",
+    points: [
+      "Vehicle listings and detail pages with search and filters",
+      "Wishlist, buy/sell journeys and finance/EMI flows",
+      "Server-side rendering for SEO",
+    ],
+    tags: ["React.js", "Next.js", "Node.js", "Express.js", "AWS"],
+  },
+  {
+    title: "Doorkeeper",
+    summary: "Admin portal for authentication and authorization",
+    text: "Central admin portal that controls access across internal and B2B applications.",
+    points: [
+      "Authentication and authorization with AWS Cognito",
+      "Serverless backend with DynamoDB",
+    ],
+    tags: ["React.js", "Node.js", "AWS Cognito", "Serverless", "DynamoDB"],
+  },
+  {
+    title: "Family Tree",
+    summary: "Personal project supporting 1000+ family members",
+    text: "Web app for mapping family relationships at scale.",
+    points: ["Supports 1000+ family members"],
+    tags: ["React.js", "Node.js"],
+  },
+];
+
+export const education = [
+  {
+    degree: "B.E., Electronics and Communication Engineering",
+    school: "CMS College of Engineering, Namakkal (Anna University)",
+    period: "April 2019 · 75%",
+  },
 ];

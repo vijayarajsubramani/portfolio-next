@@ -1,9 +1,10 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Vijayaraj S — Full Stack Developer",
+  icons: { icon: "/favicon.svg" },
+  title: "Vijayaraj S — Full Stack Developer (React, Next.js, Node.js)",
   description:
-    "Portfolio of Vijayaraj S, a full stack developer working with React, Next.js and Node.js.",
+    "Full Stack Developer with 5+ years of experience in React.js, Next.js and Node.js across e-commerce, banking and marketplace products.",
   openGraph: {
     title: "Vijayaraj S — Full Stack Developer",
     description: "React, Next.js and Node.js projects and experience.",
