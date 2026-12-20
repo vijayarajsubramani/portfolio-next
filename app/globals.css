@@ -106,6 +106,15 @@ h1 {
   text-decoration-color: var(--line);
 }
 
+.contact a {
+  color: var(--fg);
+  margin-right: 20px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--line);
+  font-size: 15px;
+}
+
 .links a:hover {
   text-decoration-color: var(--fg);
 }
@@ -140,7 +149,7 @@ h2 {
 }
 
 .title {
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .meta {
@@ -163,7 +172,7 @@ h2 {
 .skills {
   display: grid;
   gap: 10px;
-  font-size: 15px;
+  font-size: 14px;
   margin: 0;
 }
 

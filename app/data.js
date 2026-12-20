@@ -42,7 +42,6 @@ export const projects = [
   },
   {
     title: "Doorkeeper",
-    period: "2020 – 2021",
     text: `Built an admin portal that manages login and access permissions for internal and B2B applications.
      Used AWS Cognito and a serverless setup with DynamoDB to manage users in one central place.
      Connected the Node.js backend to AWS services using the AWS SDK`,
@@ -58,15 +57,25 @@ export const projects = [
 
 export const experience = [
   {
-    role: "Sonata Software",
+    role: "Sonata Software, Senior Digital Engineer",
     period: "Jun 2024 – now",
+    location: "Bangalore",
   },
   {
-    role: "Mirafra Technologies",
+    role: "Mirafra Technologies, Senior Software Engineer",
     period: "Nov 2023 – Jun 2024",
+    location: "Bangalore",
   },
-  { role: "Claritaz Tech", period: "Feb 2022 – Apr 2023" },
-  { role: "Simply-Logic Tech", period: "Feb 2020 – Jul 2021" },
+  {
+    role: "Claritaz Tech, Software Engineer",
+    period: "Feb 2022 – Apr 2023",
+    location: "Chennai",
+  },
+  {
+    role: "Simply-Logic Tech, UI Developer",
+    period: "Feb 2020 – Jul 2021",
+    location: "Chennai",
+  },
 ];
 
 export const skills = [
@@ -77,7 +86,7 @@ export const skills = [
   {
     group: "Backend",
     items:
-      "Node.js, Express.js, Nest.js, REST APIs, MongoDB, Redis, PostgreSQL, MySQL",
+      "Node.js, Express.js, Nest.js, REST APIs, MongoDB, PostgreSQL, MySQL",
   },
   { group: "Cloud", items: "AWS (Lambda, S3, Cognito, DynamoDB), Git, CI/CD" },
 ];

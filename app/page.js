@@ -20,7 +20,8 @@ export default function Home() {
       </header>
 
       <section id="contact">
-        <div className="links">
+        <h2>Contact</h2>
+        <div className="contact">
           <a href={`mailto:${profile.email}`}>{profile.email}</a>
           <a href={`tel:${profile.phone}`}>{profile.phone}</a>
           <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">
@@ -50,7 +51,6 @@ export default function Home() {
           <div className="item" key={p.title}>
             <div className="row">
               <span className="title">{p.title}</span>
-              <span className="meta">{p.period}</span>
             </div>
             <p>{p.text}</p>
             <div className="tags">{p.tags.join(" · ")}</div>
@@ -66,13 +66,25 @@ export default function Home() {
               <span className="title">{e.role}</span>
               <span className="meta">{e.period}</span>
             </div>
+            <div className="tags">{e.location}</div>
           </div>
         ))}
       </section>
 
-      <footer>
-        © {new Date().getFullYear()} {profile.name}
-      </footer>
+      <section id="experience">
+        <h2>Education</h2>
+        <div className="item">
+          <div className="row">
+            <span className="title">
+              B.E., Electronics and Communication Engineering , Anna University,
+              Chennai
+            </span>
+            <span className="meta">April 2019, Percentage: 75 %</span>
+          </div>
+        </div>
+      </section>
+
+      <footer>© {new Date().getFullYear()}</footer>
     </main>
   );
 }
