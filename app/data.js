@@ -62,7 +62,7 @@ export const experience = [
     location: "Bangalore",
   },
   {
-    role: "Mirafra Technologies, Software Engineer",
+    role: "Mirafra Technology, Software Engineer",
     period: "Nov 2023 – Jun 2024",
     location: "Bangalore",
   },
