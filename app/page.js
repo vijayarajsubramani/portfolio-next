@@ -22,13 +22,10 @@ export default function Home() {
       <section id="contact">
         <h2>Contact</h2>
         <div className="contact">
-          <a href={`mailto:${profile.email}`}>{profile.email}</a>
           <a href={`tel:${profile.phone}`}>{profile.phone}</a>
+          <a href={`mailto:${profile.email}`}>{profile.email}</a>
           <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">
             LinkedIn
-          </a>
-          <a href={profile.github} target="_blank" rel="noopener noreferrer">
-            GitHub
           </a>
         </div>
       </section>

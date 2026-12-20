@@ -11,7 +11,7 @@ export const profile = {
   email: "vijayarajsubramani@gmail.com",
   linkedin: "https://www.linkedin.com/in/vijayarajs/",
   github: "https://github.com/vijayarajsubramani",
-  phone: "+91 8526475450",
+  phone: "8526475450",
 };
 
 export const projects = [
@@ -62,7 +62,7 @@ export const experience = [
     location: "Bangalore",
   },
   {
-    role: "Mirafra Technologies, Senior Software Engineer",
+    role: "Mirafra Technologies, Software Engineer",
     period: "Nov 2023 – Jun 2024",
     location: "Bangalore",
   },
