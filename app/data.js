@@ -12,7 +12,7 @@ export const profile = {
 
 export const projects = [
   {
-    title: "Super App — Allen Solly",
+    title: "Super App ",
     period: "2024 – now",
     text: "E-commerce platform with product browsing, secure checkout and multiple payment gateway integrations. Improved page load speed by 60%.",
     tags: ["Next.js", "Node.js"],
